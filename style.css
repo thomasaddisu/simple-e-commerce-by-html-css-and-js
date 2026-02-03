@@ -1,0 +1,238 @@
+/* ------------------Universal selector----- */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+
+body{
+    background: #1a1a2e;
+}
+
+html{
+    font-size: 62.5%;
+}
+
+a{
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover{
+    color: #00d4ff;
+    padding: 0.6rem 1.2rem; 
+    border-radius: 5px;
+}
+
+button{
+    cursor: pointer;
+    color: white;
+}
+
+/* ---------------class selector */
+
+/* --------header section */
+.nav{
+    height: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #1a1a2e;
+    box-shadow: 0 0 25px #00d4ff;
+    font-size: 1.6rem;
+}
+
+.nav-list{
+    list-style: none;
+    width: 80%;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    justify-items: center;
+}
+
+.registration{
+    background: #1a1a2e;
+    border: none;
+    padding: 0.6rem 1.2rem; 
+}
+
+/*--------------product section */
+
+.product{
+    padding: 1.5rem;
+}
+
+#product-list{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+
+.product-item{
+    background: #1a1a2e;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+    
+}
+
+.addtocart{
+        background: linear-gradient(#1a1a2e, #00d4ff, #1a1a2e, #00d4ff);
+        padding: 0.6rem 1rem;
+        border-radius: 10px;
+}
+
+img{
+    width: 100px;
+}
+
+/* ----------------cart section */
+
+
+
+#cart-items{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 5px;
+}
+
+.cart-item{
+    background: #1a1a2e;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+    padding: 1.5rem;
+}
+
+.change{
+    background: #1a1a2e;
+    border: none;
+    color: #00d4ff;
+    padding: 1rem 1rem;
+    margin: 1rem 1rem;
+}
+.change:hover{
+    color: #177e92;
+}
+
+
+
+/* ------- */
+.hero {
+  height: 80vh;
+  /* url("https://images.unsplash.com/photo-1607082349566-1870c3bfa5e6"); */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.hero-content {
+  color: #fff;
+  max-width: 600px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: linear-gradient(#1a1a2e, #00d4ff, #1a1a2e, #00d4ff);
+  color: #fff;
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(#1a1a2e, #00d4ff, #1a1a2e, #00d4ff);
+  padding: 12px 28px;
+  text-decoration: none;
+  border-radius: 30px;
+  font-weight: bold;
+}
+
+/* About */
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding: 80px 60px;
+  background: #fff;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* Features */
+.features {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.feature-card {
+        background: linear-gradient(#1a1a2e, #00d4ff, #1a1a2e, #00d4ff);
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    }
+
+.feature-card h3 {
+  margin-bottom: 10px;
+  color: #040505; 
+}
+
+/* Footer */
+.footer {
+  background: #111;
+  color: #aaa;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
